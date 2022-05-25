@@ -44,7 +44,7 @@ Submit the dialog. CoExpNetViz will install its backend with conda for you (and
 keeps it up to date) and creates the network.
 
 
-#### Output
+### Output
 The created network has 3 types of nodes:
 
 - bait: represents a single bait gene. They are white and diamond shaped.
