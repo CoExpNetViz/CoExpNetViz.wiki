@@ -13,7 +13,7 @@ show how to download plaza gene fams and convert them to the desired format.
 For now please ignore the gene families arg to follow the tutorial.
 
 Files for the above command can be found in
-[coexpnetviz_example.tgz][example files]. If your current Cytoscape session has
+[example.zip](https://github.com/CoExpNetViz/coexpnetviz-data/blob/main/example.zip). If your current Cytoscape session has
 never been saved before, you'll also need to provide an `outputDir` in the above
 command as it defaults to a subdirectory of your session location. The output
 directory stores coexpnetviz.log and intermediate results.
@@ -114,4 +114,3 @@ to your Cytoscape session file (the `.cys` file):
 
 
 [Cytoscape automation]: https://manual.cytoscape.org/en/stable/Command_Tool.html
-[Example files]: http://bioinformatics.psb.ugent.be/webtools/coexpr/index.php?__controller=ui&__action=get_example_files
