@@ -27,9 +27,9 @@ co-expression. Please fill in the following:
 - Network name: `my_network`
 - Baits source: `File`
 - Baits file: `/home/user/example/baits_one_species.txt`
-- Expression matrices:
-  `/home/user/example/arabidopsis_dataset.txt;/home/user/coexpnetviz/example/tomato_dataset.txt`.
-  Do not add quotes in the dialog; that's only necessary in the command line.
+- Expression matrix 1: /home/user/example/arabidopsis_dataset.txt
+- Expression matrix 2: /home/user/coexpnetviz/example/tomato_dataset.txt
+- Note: The order in which you provide matrices does not matter, all matrix dialog fields are unioned. The first 5 fields are provided as a more convenient alternative to the 'Expression matrices' field as you can browse for the file, while the latter is offered in case you need more than 5 matrices.
 - Gene families file: `/home/user/example/plaza_mono_and_dicot_v3_fams.yml`
 
 The percentiles can be tweaked to move the cutoff points for genes to be
