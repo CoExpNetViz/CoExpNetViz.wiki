@@ -8,9 +8,7 @@ quote command arguments containing `,` or `;` with `"`, for example:
 coexpnetviz create_network baitsSource=File baitsFile=/home/user/example/baits_two_species.txt expressionMatrices="/home/user/example/arabidopsis_dataset.txt;/home/user/coexpnetviz/example/tomato_dataset.txt" networkName=my_network geneFamiliesFile=/home/user/example/plaza_mono_and_dicot_v3_fams.yml
 ```
 
-TODO gene fams won't be part of the example tgz but instead the tutorial will
-show how to download plaza gene fams and convert them to the desired format.
-For now please ignore the gene families arg to follow the tutorial.
+Gene families are not included in the example files, so please ignore the gene families argument to follow the tutorial. It's just there to show how to use it if you did have a gene families file.
 
 Files for the above command can be found in
 [example.zip](https://github.com/CoExpNetViz/coexpnetviz-data/blob/main/example.zip). If your current Cytoscape session has
