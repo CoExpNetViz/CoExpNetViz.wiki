@@ -2,5 +2,5 @@
 - [[Tutorial]]
 - [[Input formats]]
 - [[Algorithm]]
-- [[Reporting bugs, getting help with errors]]
+- [[Reporting bugs]]
 - [[Developer docs]]
