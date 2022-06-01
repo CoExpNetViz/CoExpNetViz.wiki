@@ -1,4 +1,4 @@
-When reporting a bug or when you got an error, please include the following as a zip or tgz:
+When reporting a bug or when you got an error, please include the following as 1 zip or tgz:
 
 - The error message you got; preferably as a screenshot (png, jpg, ...)
 - The files created in the output directory. Please mention it if there were none.
